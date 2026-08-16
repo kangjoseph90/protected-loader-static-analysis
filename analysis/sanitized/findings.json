@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "sample-001",
+  "analysis_mode": "static_only",
+  "findings": [
+    {
+      "id": "F-001",
+      "category": "obfuscation",
+      "title": "Runtime API resolution",
+      "confidence": "confirmed",
+      "summary": "Important capabilities were resolved dynamically and were not represented completely by the static import table."
+    },
+    {
+      "id": "F-002",
+      "category": "payload_delivery",
+      "title": "Externally supplied encrypted payload",
+      "confidence": "confirmed",
+      "summary": "The loader established a remote session, downloaded encrypted content, derived layered keys, validated a PE-like result, and handed it to a target-process path."
+    },
+    {
+      "id": "F-003",
+      "category": "cryptography",
+      "title": "Layered session and device-bound protection",
+      "confidence": "confirmed",
+      "summary": "Observed algorithm use included X25519, HKDF-SHA256, AES-256-GCM, AES-256-CBC with a separate MAC, and SHA-256. No key material is published."
+    },
+    {
+      "id": "F-004",
+      "category": "privileged_execution",
+      "title": "External kernel-component communication",
+      "confidence": "confirmed",
+      "summary": "The loader requested elevated privileges, synchronized through a named event, and used a private device-control protocol. Exact values are omitted."
+    },
+    {
+      "id": "F-005",
+      "category": "target_process",
+      "title": "Native target-process orchestration",
+      "confidence": "confirmed",
+      "summary": "Native allocation, write, context, thread-creation, and timeout paths supported a target-process handoff. Operational mapping details are omitted."
+    },
+    {
+      "id": "F-006",
+      "category": "anti_analysis",
+      "title": "Debugger, tamper, environment, and tooling checks",
+      "confidence": "confirmed",
+      "summary": "Multiple checks inspected debugger state, call-site integrity, stack state, timing, parentage, virtualization, and suspicious tooling."
+    },
+    {
+      "id": "F-007",
+      "category": "telemetry",
+      "title": "Event-driven screen capture and remote upload",
+      "confidence": "confirmed",
+      "summary": "A complete static dataflow connected virtual-desktop capture to structured event creation, serialization, and HTTPS upload. No periodic capture loop was observed."
+    },
+    {
+      "id": "F-008",
+      "category": "update",
+      "title": "Server-directed per-build self-update",
+      "confidence": "confirmed",
+      "summary": "The update flow requested a generated build, downloaded it, replaced the current executable, and restarted."
+    },
+    {
+      "id": "F-009",
+      "category": "resources",
+      "title": "Embedded encrypted resources were interface assets",
+      "confidence": "confirmed",
+      "summary": "A later analysis phase corrected the initial payload hypothesis: embedded encrypted records were proprietary interface resources and not the observed payload path."
+    }
+  ],
+  "unknowns": [
+    "final remote payload functionality",
+    "external driver implementation",
+    "exact remote wire format",
+    "runtime-only behavior"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "sample-001",
+  "source": "redacted_private_case_study",
+  "analysis_mode": "static",
+  "execution_performed": false,
+  "network_contact_performed": false,
+  "authentication_bypass_performed": false,
+  "license_bypass_performed": false,
+  "payload_recovery_performed": false,
+  "published_evidence": "aggregate_and_synthetic_only",
+  "tools": [
+    {
+      "name": "Python",
+      "version_family": "3.x"
+    },
+    {
+      "name": "pefile",
+      "version_family": "public package"
+    },
+    {
+      "name": "Capstone",
+      "version_family": "public package"
+    },
+    {
+      "name": "Ghidra",
+      "version_family": "11.x"
+    },
+    {
+      "name": "Java runtime",
+      "version_family": "21"
+    }
+  ],
+  "excluded_evidence": [
+    "original executable",
+    "payload and dump bytes",
+    "raw and decrypted resources",
+    "sample hashes and build metadata",
+    "addresses, keys, mutation constants, and identifiers",
+    "bulk decompilation",
+    "third-party tool distributions"
+  ]
+}

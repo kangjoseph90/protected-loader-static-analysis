@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "sample-001",
+  "target": "<TARGET_GAME>",
+  "remote_service": "<VENDOR_SERVER>",
+  "components": [
+    {
+      "name": "user_interface",
+      "role": "browser-based authentication, entitlement, launch, and update controls",
+      "confidence": "confirmed"
+    },
+    {
+      "name": "command_channel",
+      "role": "server-directed control messages using vendor-ws-v1",
+      "confidence": "high"
+    },
+    {
+      "name": "payload_orchestrator",
+      "role": "session establishment, download, decryption, validation, and handoff",
+      "confidence": "confirmed"
+    },
+    {
+      "name": "privileged_component_client",
+      "role": "named-event handshake and device-control communication",
+      "confidence": "confirmed"
+    },
+    {
+      "name": "telemetry_pipeline",
+      "role": "event construction, optional screen capture, serialization, and HTTPS upload",
+      "confidence": "confirmed"
+    },
+    {
+      "name": "self_update",
+      "role": "request, download, replace, and restart the loader",
+      "confidence": "confirmed"
+    }
+  ],
+  "omissions": [
+    "binary addresses",
+    "service endpoints",
+    "keys and session material",
+    "device-control values",
+    "product and account identifiers",
+    "proprietary payload bytes"
+  ]
+}

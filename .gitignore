@@ -1,0 +1,84 @@
+# Original / executable samples
+*.exe
+*.dll
+*.sys
+*.drv
+*.com
+*.scr
+
+# Binary artifacts / dumps
+*.bin
+*.dmp
+*.dump
+*.mem
+
+# Recovered proprietary content
+analysis/recovered/
+recovered/
+samples/
+sample/
+payloads/
+
+# Ghidra projects
+*.gpr
+*.rep
+.ghidra/
+
+# Bundled analysis tools
+analysis/jdk-*/
+analysis/ghidra_*/
+analysis/capa-rules/
+jdk-*/
+ghidra_*/
+capa-rules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# Generic cache/temp
+.cache/
+tmp/
+temp/
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / local config
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+secrets.*
+credentials.*
+
+# Local analysis outputs that may fingerprint a specimen
+analysis/artifacts/raw/
+analysis/artifacts/decomp/
+analysis/artifacts/decomp_p3/
+analysis/artifacts/*strings*.json
+analysis/artifacts/*key*.json
+
+# Additional proprietary analysis outputs
+analysis/artifacts/*strings*.txt
+analysis/artifacts/*xref*.json
+analysis/artifacts/*map*.json
+analysis/artifacts/*dataflow*.json
