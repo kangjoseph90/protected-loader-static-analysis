@@ -1,6 +1,6 @@
 # Sanitization Policy
 
-This public copy was created from an allowlist in a new directory. No original Git history was copied.
+This repository publishes only curated documentation, generalized tooling, and sanitized summaries.
 
 ## Replaced identifiers
 
@@ -12,7 +12,7 @@ This public copy was created from an allowlist in a new directory. No original G
 | Remote host | `<VENDOR_SERVER>` |
 | Remote URL | `https://<VENDOR_SERVER>` |
 | Game/product name | `<TARGET_GAME>` |
-| Proprietary protocol labels | `vendor-ws-v1`, `vendor-payload-L1`, `vendor-payload-L2` |
+| Proprietary protocol labels | generalized or omitted |
 | Local paths and usernames | `<LOCAL_PATH>` |
 | Function locations | semantic names such as `capture_screen()` |
 | Per-build values | omitted |

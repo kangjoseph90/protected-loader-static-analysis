@@ -11,7 +11,7 @@
     },
     {
       "name": "command_channel",
-      "role": "server-directed control messages using vendor-ws-v1",
+      "role": "server-directed control messages",
       "confidence": "high"
     },
     {

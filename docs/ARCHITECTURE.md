@@ -1,4 +1,4 @@
-# Sanitized Architecture
+# Architecture
 
 The diagram uses semantic names and placeholders. It intentionally omits binary addresses, product identifiers, endpoints, keys, and device-control values.
 
